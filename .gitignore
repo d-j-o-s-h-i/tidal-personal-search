@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.png
+patched-*.mjs
+*.asar
+*.asar.unpacked/
+.DS_Store
+Thumbs.db
