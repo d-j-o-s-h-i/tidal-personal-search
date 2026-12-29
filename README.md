@@ -13,6 +13,9 @@ Own matches are prepended to the **Top results**, to each category tab
 (Tracks, Albums, Artists, Playlists) and to the **search-bar quick suggestions**.
 Catalogue results follow unchanged. Matching is typo tolerant.
 
+> **Windows only.** This tool currently supports the TIDAL desktop app on Windows
+> (`%LOCALAPPDATA%\TIDAL\app-*`). macOS and Linux are not supported.
+
 ## Requirements
 
 - Windows, TIDAL desktop app installed (tested with TIDAL **2.49.0** / web client 2026.12.15)
